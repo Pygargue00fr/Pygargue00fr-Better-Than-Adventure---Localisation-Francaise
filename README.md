@@ -15,6 +15,7 @@ Mods inclus :
 -e4BTA_voice
 -Better with bags.
 -Better With Bigshrooms
+-The Switch
 
 Téléchargement : Assurez-vous d'avoir un fichier zip intitulé fr_FR, renommez le si nécessaire sinon vous risquez un plantage au lancement du jeu.
 
