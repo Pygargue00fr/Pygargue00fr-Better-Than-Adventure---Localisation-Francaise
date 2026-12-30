@@ -1,0 +1,53 @@
+biome.overworld.theswitch=L'altération
+
+tile.theswitch.livingdirt.name=Terre éveillée
+tile.theswitch.livingdirt.desc=Ça pulse sous vos pieds, vous pouvez en sentir les battements.
+
+tile.theswitch.livinggrass.name=Herbe éveillée
+tile.theswitch.livinggrass.desc=Ça pulse sous vos pieds, vous pouvez en sentir les battements.
+
+tile.theswitch.hauntedlog.name=Bûche hantée
+tile.theswitch.hauntedlog.desc=Un morceau de bois en décomposition, dépourvu de toute couleur marquée. J'ai l'impression que quelque chose se trouvait à l'intérieur.
+
+tile.theswitch.seeinglog.name=Bûche dévisageante
+tile.theswitch.seeinglog.desc=Elle vous suis du regards...
+
+tile.theswitch.hauntedleaves.name=Feuilles hantées
+tile.theswitch.hauntedleaves.desc=Feuilles mortes craquant sous vos pieds.
+
+tile.theswitch.deadflowers.name=Fleurs mortes
+tile.theswitch.deadflowers.desc=Toute couleur a disparu de ces fleurs.
+
+tile.theswitch.flesh.name=Chair
+tile.theswitch.flesh.desc=C'est visqueux et dégoulinant. Ça semble assez tendu.
+
+tile.theswitch.heartflesh.name=Coeur de chair
+tile.theswitch.heartflesh.desc=Ça palpite de manière rythmée.
+
+tile.theswitch.switchcore.name=Coeur d'altération
+tile.theswitch.switchcore.desc=Une masse musculaire charnue, contenant généralement une perle de sang.
+
+
+
+
+
+item.theswitch.trickortreatbucket.name=Seau de bonbons ou de sorts
+item.theswitch.trickortreatbucket.desc=U...pour tenter votre chance et obtenir des cadeaux de la part des esprits !
+
+item.theswitch.bloodpearl.name=Perle sanglante
+item.theswitch.bloodpearl.desc=Une perle d'un rouge sanguin dense, située au cœur de l’altération.
+
+item.theswitch.sanitycharm.name=Charme de santé mentale
+item.theswitch.sanitycharm.desc=Protège les cochons harnachés de la psychose provoquée par l’altération.
+
+item.theswitch.ectoplasm.name=Ectoplasme
+item.theswitch.ectoplasm.desc=L’essence d’un être ayant autrefois existé, sous sa forme la plus spirituelle.
+
+item.theswitch.ghostorb.name=Orbe spectrale
+item.theswitch.ghostorb.desc=Ramène un esprit amical dans ce monde.
+
+subtitles.mob.spirit.speak="Murmure d'esprit"
+subtitles.mob.spirit.hurt="Esprit meurs"
+subtitles.mob.spirit.death="Esprit blessé"
+subtitles.mob.spirit.vanish="Esprit dissparaît"
+subtitles.ambient.weather.bloodrain="Pluie sanguinolente"
