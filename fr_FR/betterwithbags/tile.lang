@@ -1,0 +1,12 @@
+tile.betterwithbags.backpack.block.small.name=Sacoche en cuir
+tile.betterwithbags.backpack.block.small.desc=Une petite sacoche en cuir, déposée. 9 emplacements d'inventaire
+tile.betterwithbags.backpack.block.medium.name=Sac à dos en cuir
+tile.betterwithbags.backpack.block.medium.desc=Un sac à dos en cuir de taille moyenne. 18 emplacements d'inventaire.
+tile.betterwithbags.backpack.block.large.name=Grand sac à dos en cuir
+tile.betterwithbags.backpack.block.large.desc=Un grand sac à dos en cuir, posé. 27 emplacements d'inventaire.
+tile.betterwithbags.backpack.block.reinforced.name=Sac de voyage renforcé
+tile.betterwithbags.backpack.block.reinforced.desc=Un sac de voyage renforcé, posé. 36 emplacements d'inventaire.
+tile.betterwithbags.backpack.block.nether.name=Sac d'explorateur des Tréfonds
+tile.betterwithbags.backpack.block.nether.desc=Sac des Tréfonds posé, résistant au feu. 27 emplacements d'inventaire.
+tile.betterwithbags.bedroll.name=Sac de couchage
+tile.betterwithbags.bedroll.desc=Un sac de couchage posé. Dormez sans définir votre point d'apparition.

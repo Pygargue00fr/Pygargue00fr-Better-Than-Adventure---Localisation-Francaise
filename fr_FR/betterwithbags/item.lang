@@ -1,0 +1,12 @@
+item.betterwithbags.backpack.small.name=Sacoche en cuir
+item.betterwithbags.backpack.small.desc=Une simple pochette en cuir. +9 emplacements d'inventaire.
+item.betterwithbags.backpack.medium.name=Sac à dos en cuir
+item.betterwithbags.backpack.medium.desc=Un sac de voyage robuste. +18 emplacements d'inventaire.
+item.betterwithbags.backpack.large.name=Grand sac à dos en cuir
+item.betterwithbags.backpack.large.desc=Un sac de randonnée spacieux. +27 emplacements d'inventaire. Ralentit légèrement les déplacements.
+item.betterwithbags.backpack.reinforced.name=Sac de voyage renforcé
+item.betterwithbags.backpack.reinforced.desc=Capacité de stockage maximale. +36 emplacements d'inventaire. Ralentit les déplacements.
+item.betterwithbags.backpack.nether.name=Sac d'explorateur des Tréfonds
+item.betterwithbags.backpack.nether.desc=Sac résistant au feu, doté de la magie de l'olivine. +27 emplacements d'inventaire.
+item.betterwithbags.bedroll.name=Sac de couchage
+item.betterwithbags.bedroll.desc=Un sac de couchage transportable. Permet de passer la nuit sans définir de point d'apparition.
